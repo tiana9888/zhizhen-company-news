@@ -1,0 +1,4 @@
+interface:
+  display_name: "智诊科技企业动态技能"
+  short_description: "按智诊科技官方口吻撰写企业动态，提供标题、大纲和发布送审稿"
+  default_prompt: "请用 $zhizhen-company-news 根据我提供的可公开材料写一篇智诊科技公众号企业动态。"
